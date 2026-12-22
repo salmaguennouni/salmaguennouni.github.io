@@ -24,7 +24,7 @@ My research focuses on developing multi-scale and multi-temporal models to bette
 
 I graduated from **ENSTA Paris**, where I specialised in applied mathematics. Alongside my engineering studies, I completed a Master's degree in *Mathematics for Life Sciences* (Mathématiques pour les Sciences du Vivant), co-accredited by École Polytechnique and Université Paris-Saclay.
 
-My previous research experiences include a research internship at the **University of Cambridge**, where I worked on causal discovery, and a research project at **INRAE**, focusing on statistical learning and machine learning applications to plant genetics.
+My previous research experiences include a research internship at the **University of Cambridge**, where I worked on causal discovery, and a research project in collaboration with **AgroParisTech** and **INRAE**, focusing on statistical learning and machine learning applications to plant genetics.
 
 ## Professional experience
 
