@@ -21,6 +21,13 @@ In partnership with Veolia.
 - **Industry partner:** Veolia (CIFRE PhD).
 - **Supervisor:** Dr. Gilles Faÿ.
 - **Research topic:** *Multi-scale and multi-temporal approaches for modelling water consumption in France: optimizing the trade-offs between accuracy, uncertainty, interpretability and frugality.*
+  
+
+**Collège des Ingénieurs** — MBA, Sciences & Management Program  
+*2025 – Present*
+
+- Parallel executive education program undertaken alongside my PhD.
+- Focus on management, leadership, strategy, innovation and business development.
 
 
 **École Polytechnique & Université Paris-Saclay** — M.Sc. in Mathematics for Life Sciences  
