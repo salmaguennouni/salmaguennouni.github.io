@@ -9,20 +9,43 @@ redirect_from:
 
 ## Education
 
-**CentraleSupélec** — PhD in Applied Mathematics  
+
+## Education
+
+**CentraleSupélec** — Ph.D. in Applied Mathematics  
 *2025 – Present*
 
-In partnership with Veolia. Research on multi-scale and multi-temporal approaches for modelling water consumption in France.
+In partnership with Veolia.
 
-**École Polytechnique & Université Paris-Saclay** — Master's degree in Mathematics for Life Sciences  
+- **Research laboratory:** MICS (Mathematics and Computer Science).
+- **Industry partner:** Veolia (CIFRE PhD).
+- **Supervisor:** Dr. Gilles Faÿ.
+- **Research topic:** *Multi-scale and multi-temporal approaches for modelling water consumption in France: optimizing the trade-offs between accuracy, uncertainty, interpretability and frugality.*
+
+
+**École Polytechnique & Université Paris-Saclay** — M.Sc. in Mathematics for Life Sciences  
 *2023 – 2024*
 
-Research project on functional brain imaging and reconstruction of visual stimuli from fMRI data.
+- **Research project:** *Identification of Plant Varieties Robust to Environmental Stress.*, conducted with a joint research unit of AgroParisTech, INRAE, CNRS and Université Paris-Saclay.
+- **Supervisors:** Dr. Tristan Mary-Huard and Dr. Laurence Moreau.
+
 
 **ENSTA Paris** — Engineering Degree in Applied Mathematics  
 *2020 – 2024*
 
-Specialisation in applied mathematics and statistical modelling.
+- Graduated in the top 10% of the cohort.
+- **Applied Mathematics major:** coursework covering:
+  - **Probability and Statistics:** Markov chains, discrete-time martingales and statistical modelling.
+  - **Analysis and Partial Differential Equations:** functional analysis and finite element methods.
+  - **Optimization and Control:** differentiable optimization, optimization algorithms, systems control and operations research.
+  - **Scientific Computing:** scientific programming in C++ and numerical simulation.
+
+- **Mathematics for Health and the Environment specialization:** interdisciplinary coursework at the interface of applied mathematics, life sciences and environmental applications, including:
+  - Medical imaging.
+  - Mathematical modelling and estimation in cardiac biomechanics.
+  - Deep learning.
+
+
 
 ## Research Experience
 
