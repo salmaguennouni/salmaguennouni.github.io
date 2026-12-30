@@ -67,6 +67,11 @@ H2Opportunity combined environmental education, practical activities, intercultu
 
 <div class="project-gallery">
   <figure>
+    <img src="/images/projects/madeira/madeira_pres.JPG" alt="Group presentation about water in France"/>
+    <figcaption>Sharing perspectives on water management in France</figcaption>
+  </figure>
+  
+  <figure>
     <img src="/images/projects/madeira/madere_landscape.jpg" alt="Landscape of Madeira"/>
     <figcaption>Discovering Madeira</figcaption>
   </figure>
@@ -74,11 +79,6 @@ H2Opportunity combined environmental education, practical activities, intercultu
   <figure>
     <img src="/images/projects/madeira/porto_santo_landscape.jpg" alt="Landscape of Porto Santo"/>
     <figcaption>Exploring Porto Santo</figcaption>
-  </figure>
-
-  <figure>
-    <img src="/images/projects/madeira/madeira_pres.JPG" alt="Group presentation about water in France"/>
-    <figcaption>Sharing perspectives on water management in France</figcaption>
   </figure>
 </div>
 
