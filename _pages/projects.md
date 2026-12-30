@@ -4,36 +4,81 @@ permalink: /projects/
 author_profile: true
 ---
 
-## H2Opportunity — Youth Exchange on Water Sustainability
-
-*Madeira & Porto Santo, Portugal | 18–26 September 2026*  
+## H2Opportunity — From Water Awareness to Youth Action
+*Erasmus+ Youth Exchange | Madeira & Porto Santo, Portugal | 18–26 September 2026*  
 *Organised by Humaniterra*
 
-Participated in an international youth exchange focused on water sustainability, environmental challenges and youth engagement. The programme brought together participants from different European backgrounds to exchange perspectives, share knowledge and explore local and global environmental issues.
+H2Opportunity brought together young people from six European countries — France, Portugal, Slovenia, Türkiye, Sweden and Serbia — for an international exchange focused on water sustainability, environmental awareness and youth engagement.
 
-### My contribution
+Through non-formal education, collaborative workshops and field activities, we explored how water scarcity affects different territories and communities, and how individual and collective actions can contribute to more sustainable water use.
 
-Drawing on my professional experience as a Data Scientist at Veolia and my PhD research in water consumption modelling, I contributed my knowledge and expertise in the water sector to the discussions and group activities.
+### Discover — Understanding water and our habits
 
-I prepared and delivered a presentation entitled *Water in Our Country*, introducing the situation of water resources and management in France. The presentation covered:
+We explored the global and local challenges surrounding water resources through interactive workshops and group discussions.
 
-- **Water resources and consumption:** the distribution of freshwater resources and national water consumption patterns.
-- **Water scarcity:** the effects of climate change, droughts, heatwaves, infrastructure leakage and competing water uses.
-- **Water management policies:** France's national Water Plan and its objectives for reducing water withdrawals.
-- **Sustainable practices:** wastewater reuse, water conservation and initiatives to improve the resilience of water systems.
+Activities included:
+- Exploring the concept of **water footprint** and the impact of our everyday habits.
+- Comparing water-related challenges and practices across participating countries.
+- Discussing the links between climate change, water scarcity, consumption and environmental sustainability.
+- Taking part in team-building activities and intercultural exchanges.
 
-### Discovering Porto Santo: water challenges in an island context
+### Engage — Exploring local water challenges
 
-The exchange also provided an opportunity to discover Porto Santo, a small inhabited island in the Madeira archipelago.
+During our stay in Porto Santo, we discovered the island and its specific environmental context.
 
-Its environmental context offers an interesting perspective on water sustainability. Unlike the neighbouring island of Madeira, Porto Santo has a relatively dry climate, with average annual rainfall below 400 mm. Its freshwater resources are limited, and its streams generally flow only after winter rainfall.
+We explored the challenges faced by island territories, particularly the relationship between limited freshwater resources, a relatively dry climate, tourism and the need for sustainable resource management.
 
-These characteristics make water availability and resource management particularly important for the island. Its dependence on tourism also raises questions about balancing seasonal demand with limited natural resources.
+Field activities and exchanges encouraged us to connect the topics discussed during the workshops with local realities and perspectives.
 
-Discovering the island helped me connect the broader discussions on water scarcity and sustainability with the specific challenges faced by island territories.
+We interviewed local residents and tourists to learn about their perceptions of water availability, water management and water-related challenges in their respective countries. These conversations allowed us to gather first-hand perspectives, compare experiences across different backgrounds and better understand how water issues are perceived in everyday life
 
-### Presentation
+### Act — Turning awareness into action
 
-*Water in Our Country — France*
+Working in international teams, we developed awareness-raising ideas and communication materials to promote responsible water use.
 
-[View the presentation (PDF)](/files/Water_in_Our_Country.pdf)
+The activities included:
+- Sharing experiences and perspectives through group discussions and interviews.
+- Designing awareness campaigns and digital communication materials.
+- Developing creative messages to encourage more sustainable water habits.
+- Working collectively on ideas for local action and environmental engagement.
+
+The exchange also included intercultural activities, allowing us to share our cultures, traditions and perspectives while building connections across countries.
+
+### Sharing knowledge: Water in France
+
+As part of the French group's contribution, we prepared and presented *Water in Our Country*, an overview of water resources and management in France.
+
+Drawing on knowledge from the French water sector, the presentation addressed:
+- The distribution of freshwater resources and national water consumption.
+- The effects of climate change, droughts and heatwaves on water availability.
+- Water losses from ageing infrastructure and competing water uses.
+- National water management policies, wastewater reuse and conservation initiatives.
+
+This contribution brought a professional perspective on water management into the group's discussions and enabled us to compare the French situation with challenges experienced in other participating countries.
+
+### Learning through international exchange
+
+H2Opportunity combined environmental education, practical activities, intercultural dialogue and collective action. It provided an opportunity to learn from different national contexts, exchange knowledge and develop a shared understanding of water sustainability.
+
+**Project presentation:** [Water in Our Country — France (PDF)](/files/Water_in_Our_Country.pdf)
+
+
+### Project gallery
+
+<div class="project-gallery">
+  <figure>
+    <img src="/images/projects/madeira/madere_landscape.jpg" alt="Landscape of Madeira"/>
+    <figcaption>Discovering Madeira</figcaption>
+  </figure>
+
+  <figure>
+    <img src="/images/projects/madeira/porto_santo_landscape.jpg" alt="Landscape of Porto Santo"/>
+    <figcaption>Exploring Porto Santo</figcaption>
+  </figure>
+
+  <figure>
+    <img src="/images/projects/madeira/madeira_pres.JPG" alt="Group presentation about water in France"/>
+    <figcaption>Sharing perspectives on water management in France</figcaption>
+  </figure>
+</div>
+
