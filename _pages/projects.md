@@ -90,7 +90,7 @@ The youth exchange took place in Madeira and Porto Santo, two Portuguese islands
 
 ### The French Team
 <figure>
-  <img src="/images/projects/madeira/group_pic.HEIC"
+  <img src="/images/projects/madeira/group_pic.jpeg"
        alt="The French team during the H2Opportunity youth exchange"/>
   <figcaption>
     The French team, sharing French culture during the youth exchange.
