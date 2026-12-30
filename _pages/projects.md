@@ -70,7 +70,8 @@ H2Opportunity combined environmental education, practical activities, intercultu
     <img src="/images/projects/madeira/madeira_pres.JPG" alt="Group presentation about water in France"/>
     <figcaption>Sharing perspectives on water management in France</figcaption>
   </figure>
-  
+</div>
+
 ### The locations
 
 The youth exchange took place in Madeira and Porto Santo, two Portuguese islands in the North Atlantic. Their landscapes and environmental characteristics provide an interesting context for exploring water resources, water scarcity and sustainability in island territories.
